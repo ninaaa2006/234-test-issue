@@ -1,1 +1,3 @@
 Hello Pull Request Lab
+Comitt 1 for testing rebase and merge
+Commit 2 for testing rebase and merge
